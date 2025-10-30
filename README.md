@@ -22,7 +22,7 @@ Resumo:
 1.  Clone o repositório:
 
 ```bash
-git clone <[seu-repo-url](https://github.com/AlvesJuliaZenitsu/awsfoudations-localstackawscli)>
+git clone <(https://github.com/AlvesJuliaZenitsu/awsfoudations-localstackawscli)>
 cd bootcamp-tarefas-automatizadas
 ```
 
