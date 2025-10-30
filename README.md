@@ -22,7 +22,7 @@ Resumo:
 1.  Clone o repositório:
 
 ```bash
-git clone <seu-repo-url>
+git clone <[seu-repo-url](https://github.com/AlvesJuliaZenitsu/awsfoudations-localstackawscli)>
 cd bootcamp-tarefas-automatizadas
 ```
 
@@ -53,7 +53,7 @@ bash examples/upload-example.sh
 6. Ver resultado no DynamoDB:
 
 ```bash
-aws --endpoint-url=${LOCALSTACK_ENDPOINT:-http://localhost:4566} dynamodb scan --table-name InvoicesTable
+aws --endpoint-url=${LOCALSTACK_ENDPOINT-http://localhost:4566} dynamodb scan --table-name InvoicesTable
 ```
 
 7. Para atualizar o código da Lambda:
