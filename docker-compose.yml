@@ -1,0 +1,19 @@
+version: "3.8"
+services:
+  localstack:
+    image: localstack/localstack:1.4
+    container_name: localstack
+    ports:
+      - "4566:4566"
+      - "4571:4571"
+    environment:
+      - SERVICES=s3,lambda,dynamodb,iam
+      - DEBUG=1
+      - DEFAULT_REGION=us-east-1
+      - AWS_ACCESS_KEY_ID=test
+      - AWS_SECRET_ACCESS_KEY=test
+      - LAMBDA_EXECUTOR=docker
+      - DOCKER_HOST=unix:///var/run/docker.sock
+    volumes:
+      - ./lambda:/var/task
+      - /var/run/docker.sock:/var/run/docker.sock
